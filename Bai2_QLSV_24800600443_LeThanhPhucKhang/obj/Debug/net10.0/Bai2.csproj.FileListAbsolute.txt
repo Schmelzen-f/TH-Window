@@ -1,0 +1,16 @@
+M:\LeThanhPhucKhang443\Bai2\bin\Debug\net10.0\Bai2.exe
+M:\LeThanhPhucKhang443\Bai2\bin\Debug\net10.0\Bai2.deps.json
+M:\LeThanhPhucKhang443\Bai2\bin\Debug\net10.0\Bai2.runtimeconfig.json
+M:\LeThanhPhucKhang443\Bai2\bin\Debug\net10.0\Bai2.runtimeconfig.dev.json
+M:\LeThanhPhucKhang443\Bai2\bin\Debug\net10.0\Bai2.dll
+M:\LeThanhPhucKhang443\Bai2\bin\Debug\net10.0\Bai2.pdb
+M:\LeThanhPhucKhang443\Bai2\obj\Debug\net10.0\Bai2.GeneratedMSBuildEditorConfig.editorconfig
+M:\LeThanhPhucKhang443\Bai2\obj\Debug\net10.0\Bai2.AssemblyInfoInputs.cache
+M:\LeThanhPhucKhang443\Bai2\obj\Debug\net10.0\Bai2.AssemblyInfo.cs
+M:\LeThanhPhucKhang443\Bai2\obj\Debug\net10.0\Bai2.csproj.CoreCompileInputs.cache
+M:\LeThanhPhucKhang443\Bai2\obj\Debug\net10.0\Bai2.dll
+M:\LeThanhPhucKhang443\Bai2\obj\Debug\net10.0\refint\Bai2.dll
+M:\LeThanhPhucKhang443\Bai2\obj\Debug\net10.0\Bai2.pdb
+M:\LeThanhPhucKhang443\Bai2\obj\Debug\net10.0\Bai2.genruntimeconfig.cache
+M:\LeThanhPhucKhang443\Bai2\obj\Debug\net10.0\ref\Bai2.dll
+M:\LeThanhPhucKhang443\Bai2\obj\Debug\net10.0\Bai2.csproj.Up2Date
